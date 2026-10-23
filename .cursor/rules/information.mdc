@@ -1,0 +1,56 @@
+---
+description: Fuentes de información y mapa del repo ayudando-ando
+alwaysApply: true
+---
+
+# Fuentes de información (ayudando-ando)
+
+Sitio **Next.js 16** (App Router) — proyecto social Ayudando-Ando: landing, donaciones y transparencia pública. Respuesta al usuario en **español**; commits en **inglés**.
+
+## Stack
+
+| Capa | Tecnología |
+| :--- | :--- |
+| Framework | Next.js 16 |
+| UI | React 19, TypeScript |
+| Estilos | Tailwind CSS v4 (`src/app/globals.css`), tema claro/oscuro |
+| Iconos | Lucide React |
+| Datos dinámicos | Firebase Auth (admin) + Firestore (`site/publicConfig`) |
+| Tests | Vitest |
+| Alias | `@/*` → `src/*` |
+
+## Mapa del repositorio
+
+| Qué | Dónde |
+| :--- | :--- |
+| Rutas públicas | `src/app/` — `/`, `/donar`, `/transparencia` |
+| Admin | `src/app/admin/` — login + panel |
+| API admin | `src/app/api/admin/` — sesión y site-config |
+| Features | `src/features/home/`, `donate/`, `transparency/`, `admin/` |
+| Layout global | `src/components/layout/` |
+| Config de sitio | `src/lib/site-config/` |
+| Firebase | `src/lib/firebase/` |
+| Transparencia (lógica) | `src/lib/transparency/` |
+| Fallback JSON | `src/data/transparency-entries.json` |
+| Reglas del agente | `.cursor/rules/` |
+
+## Rutas principales
+
+| Ruta | Propósito |
+| :--- | :--- |
+| `/` | Landing |
+| `/donar` | Nequi, PayPal, Vaki |
+| `/transparencia` | Recaudo, gastos, movimientos |
+| `/admin/login` | Login Firebase (usuario autorizado) |
+| `/admin` | Editar donaciones y transparencia |
+
+## Variables de entorno clave
+
+- Públicas: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_NEQUI_*`, `NEXT_PUBLIC_PAYPAL_URL`, `NEXT_PUBLIC_FIREBASE_*`
+- Servidor: `FIREBASE_PROJECT_ID`, `FIREBASE_CLIENT_EMAIL`, `FIREBASE_PRIVATE_KEY`, `FIREBASE_ADMIN_UID`
+
+## Qué evitar
+
+- Commitear `.env` o credenciales Firebase.
+- Exponer Admin SDK o `FIREBASE_PRIVATE_KEY` al cliente.
+- Escribir en Firestore desde el browser (solo Admin SDK en API routes).

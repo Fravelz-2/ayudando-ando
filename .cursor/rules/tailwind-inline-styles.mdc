@@ -1,0 +1,23 @@
+---
+description: Estilos Ayudando-Ando — Tailwind inline, tokens aa-*
+globs: src/**/*.{tsx,ts,jsx,js}
+alwaysApply: false
+---
+
+# Estilos (ayudando-ando)
+
+- **`globals.css`** — Tailwind v4 + tokens de marca (`--aa-accent`, `--aa-bg`, `--aa-focus-ring`, etc.).
+- Clases Tailwind **en el JSX** (`className`, `className={cn(...)}`).
+- Tema claro por defecto; oscuro vía `next-themes` y clase `.dark`.
+
+## Prohibido
+
+- Archivos que exporten strings de clases para importar en otros archivos.
+- Colores hardcodeados fuera de tokens (`#ce1126` en JSX) salvo casos excepcionales documentados.
+
+## Permitido
+
+- `cn()` desde `@/lib/cn`.
+- `focusRing`, `focusLink`, `focusInput` desde `@/lib/focus-ring`.
+- Tokens en `@theme inline` de `globals.css`.
+- Iconos Lucide (`lucide-react`) con `aria-hidden` cuando son decorativos.
