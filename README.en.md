@@ -26,7 +26,7 @@ Deployed at [ayudando-ando.vercel.app](https://ayudando-ando.vercel.app), with F
   </a>
 </p>
 
-## ✨ Features
+## Features
 
 - Donation and transparency site.
 - Firebase, CI, and `pnpm test`.
@@ -35,13 +35,13 @@ Deployed at [ayudando-ando.vercel.app](https://ayudando-ando.vercel.app), with F
 > [!NOTE]
 > The web app is built. Showing it requires fundraising and expenses to be visible, not only promised.
 
-## 🛠️ Tech stack
+## Tech stack
 
 - **Next.js and React** — the site.
 - **Firebase** — campaign data.
 - **pnpm** — scripts and tests.
 
-## 🚀 Quick start
+## Quick start
 
 ```bash
 cp .env.example .env.local
@@ -52,14 +52,14 @@ pnpm dev
 > [!IMPORTANT]
 > Copy `.env.example` to `.env.local`. Without Firebase the transparency page has no figures.
 
-## 📖 Usage
+## Usage
 
 `pnpm test` runs the suite. `pnpm dev` opens the local site.
 
 > [!TIP]
 > Before a demo, open the expenses page and check that there are figures, not an empty block.
 
-## 🤝 Contributing
+## Contributing
 
 > [!CAUTION]
 > Private repo and no license. The transparency promise does not hold if expenses are not visible.
@@ -69,6 +69,6 @@ Repository by [FraVelz](https://github.com/FraVelz). It is still private.
 > [!WARNING]
 > Do not commit `.env.local`. Firebase keys stay out of git.
 
-## 📄 License
+## License
 
 This repository does not include a license file.

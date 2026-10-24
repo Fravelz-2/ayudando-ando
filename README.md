@@ -26,7 +26,7 @@ Desplegado en [ayudando-ando.vercel.app](https://ayudando-ando.vercel.app), con 
   </a>
 </p>
 
-## ✨ Características
+## Características
 
 - Sitio de donación y transparencia.
 - Firebase, CI y `pnpm test`.
@@ -35,13 +35,13 @@ Desplegado en [ayudando-ando.vercel.app](https://ayudando-ando.vercel.app), con 
 > [!NOTE]
 > La web está construida. Enseñarla pide que recaudación y gastos estén visibles, no solo prometidos.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - **Next.js y React** — el sitio.
 - **Firebase** — datos de la campaña.
 - **pnpm** — scripts y pruebas.
 
-## 🚀 Inicio rápido
+## Inicio rápido
 
 ```bash
 cp .env.example .env.local
@@ -52,14 +52,14 @@ pnpm dev
 > [!IMPORTANT]
 > Copia `.env.example` a `.env.local`. Sin Firebase la transparencia no tiene cifras.
 
-## 📖 Uso
+## Uso
 
 `pnpm test` corre la suite. `pnpm dev` abre el sitio local.
 
 > [!TIP]
 > Antes de una demo, abre la página de gastos y comprueba que hay cifras, no un bloque vacío.
 
-## 🤝 Contribuir
+## Contribuir
 
 > [!CAUTION]
 > Repo privado y sin licencia. La promesa de transparencia no se sostiene si los gastos no se ven.
@@ -69,6 +69,6 @@ Repositorio de [FraVelz](https://github.com/FraVelz). Sigue en privado.
 > [!WARNING]
 > No subas `.env.local`. Las claves de Firebase se quedan fuera de git.
 
-## 📄 Licencia
+## Licencia
 
 Este repositorio no incluye un archivo de licencia.
