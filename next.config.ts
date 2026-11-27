@@ -32,6 +32,7 @@ if (process.env.NODE_ENV === "production") {
 }
 
 const nextConfig: NextConfig = {
+  allowedDevOrigins: ["127.0.0.1", "localhost"],
   serverExternalPackages: ["firebase-admin", "jwks-rsa", "jose"],
   experimental: {
     viewTransition: true,
