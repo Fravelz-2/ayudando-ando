@@ -10,7 +10,7 @@
 
 <p align="center">A donation and transparency site. The web app is built. The repo is private.</p>
 
-Deployed at [ayudando-ando.vercel.app](https://ayudando-ando.vercel.app), with Firebase, CI, and tests. To show it, the promised fundraising and expenses have to actually be visible.
+Deployed at [ayudando-ando-beta.vercel.app](https://ayudando-ando-beta.vercel.app), with Firebase, CI, and tests. To show it, the promised fundraising and expenses have to actually be visible.
 
 <p align="center">
   <a href="https://github.com/FraVelz/ayudando-ando/actions/workflows/ci.yml"><img src="https://github.com/FraVelz/ayudando-ando/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>

@@ -10,7 +10,7 @@
 
 <p align="center">Sitio de donación y transparencia. La web está hecha. El repo es privado.</p>
 
-Desplegado en [ayudando-ando.vercel.app](https://ayudando-ando.vercel.app), con Firebase, CI y pruebas. Para enseñarlo, la recaudación y los gastos prometidos tienen que verse de verdad.
+Desplegado en [ayudando-ando-beta.vercel.app](https://ayudando-ando-beta.vercel.app), con Firebase, CI y pruebas. Para enseñarlo, la recaudación y los gastos prometidos tienen que verse de verdad.
 
 <p align="center">
   <a href="https://github.com/FraVelz/ayudando-ando/actions/workflows/ci.yml"><img src="https://github.com/FraVelz/ayudando-ando/actions/workflows/ci.yml/badge.svg" alt="Estado de CI"></a>

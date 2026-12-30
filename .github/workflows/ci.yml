@@ -102,7 +102,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      NEXT_PUBLIC_SITE_URL: https://ayudando-ando.vercel.app
+      NEXT_PUBLIC_SITE_URL: https://ayudando-ando-beta.vercel.app
 
     steps:
       - name: Checkout

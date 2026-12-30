@@ -18,7 +18,7 @@ export function getSiteUrl(): string {
     return "http://localhost:3000";
   }
 
-  return "https://ayudando-ando.vercel.app";
+  return "https://ayudando-ando-beta.vercel.app";
 }
 
 export const SITE_NAME = "Ayudando-Ando";
